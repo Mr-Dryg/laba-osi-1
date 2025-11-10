@@ -7,5 +7,4 @@ add_executable(child src/remove_vowels.c)
 target_link_libraries(child PRIVATE lib)
 
 add_executable(main main.c)
-# add_executable(main new_main.c)
 target_link_libraries(main PRIVATE lib)
